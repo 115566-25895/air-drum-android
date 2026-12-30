@@ -1,0 +1,27 @@
+# ---------- Android / Gradle 构建产物与本地配置 ----------
+AndroidStudioProjects/AIRDRUM/.gradle/
+AndroidStudioProjects/AIRDRUM/.idea/
+AndroidStudioProjects/AIRDRUM/.kotlin/
+AndroidStudioProjects/AIRDRUM/build/
+AndroidStudioProjects/AIRDRUM/app/build/
+AndroidStudioProjects/AIRDRUM/local.properties
+AndroidStudioProjects/AIRDRUM/**/*.iml
+AndroidStudioProjects/AIRDRUM/captures/
+*.apk
+*.aab
+*.bak
+
+# ---------- 非代码交付物（报告 / PPT / 任务书 / 素材，留在本地） ----------
+*.docx
+*.pptx
+*.pdf
+AirDrum软件介绍.html
+.screenshots/
+AndroidStudioProjects/ppppt/
+AndroidStudioProjects/image/
+
+# ---------- 系统与临时文件 ----------
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
